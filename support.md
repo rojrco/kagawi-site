@@ -24,10 +24,10 @@ Check that Kagawi is allowed to read them in the Health app (Sharing, Apps, Kaga
 Sign in first (You tab). Then, on the Habits tab, open a routine, tap Edit, choose "Share this routine", and tap "Send the code" to send your friend the 6-character code. They open the You tab, choose "Join with a code", and enter it. Each of you sets your own goals, and you only see what got done.
 
 **How do I sign out?**
-On the You tab choose Sign Out. You can keep your habits on the phone or remove them. Routines shared with friends always come off the phone when you sign out, and come back when you sign in again.
+On the You tab open Account and choose Sign Out. You can keep your habits on the phone or remove them. Routines shared with friends always come off the phone when you sign out, and come back when you sign in again.
 
 **How do I delete my account?**
-On the You tab, scroll to "Delete your account". This removes your account and everything stored online (your name, your backup, and what you share with friends). You choose whether your habits stay on the phone or are removed too. It cannot be undone.
+On the You tab open Account and choose "Delete Account" at the bottom. This removes your account and everything stored online (your name, your backup, and what you share with friends). You choose whether your habits stay on the phone or are removed too. It cannot be undone.
 
 **I have a new phone.**
 Sign in with the same Apple ID and your routines, habits and ticks arrive. Apple Health numbers are read fresh on each device.

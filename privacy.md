@@ -4,7 +4,7 @@ title: Kagawi privacy policy
 
 # Kagawi privacy policy
 
-Last updated: November 8, 2026
+Last updated: November 16, 2026
 
 Kagawi is run by JR Francisco ("we"). This page explains what Kagawi does with your information. The short version: Kagawi works without an account, your Apple Health numbers never leave your phone, there are no ads, and we do not track you.
 
@@ -34,9 +34,25 @@ Signing in is optional. When you do, we store:
 - Friends see which shared habits you ticked on which days. They never see what you did not do, your Health numbers, or any rankings.
 - A Cheer is a short message from one group member to another about showing up today. We store who sent it to whom, in which group.
 
+## Notifications from friends
+
+If you are signed in and allow notifications, Kagawi can tell you when something happens with the people you share with. To do that we store:
+
+- **Your notification token:** a code that Apple gives the app so a notification can reach your phone. It is removed when you sign out of Kagawi, and deleted with your account.
+- **Your notification choices and time zone:** which kinds of notification you want (cheers, join requests, new group members, and friends' updates, with the times of day you chose), and your phone's time zone so a note arrives at your own morning, midday or evening.
+
+What the notifications say:
+
+- When someone cheers you, you get a notification with their display name and the group.
+- When someone asks to join a group or routine you run, you get their display name and a way to let them in or say not now. If you let someone in, they are told they are in. If you say not now, they are told nothing.
+- When someone joins a group you are in, you get their display name and the group's name.
+- At the times you chose, you may get a short note naming the people who showed up in the groups and routines you share. It only names people who showed up. It never includes counts of who did not, rankings, or your Apple Health numbers.
+
+Notifications are delivered through Apple's push notification service. You can turn each kind off on the You tab under Notifications, or turn notifications off for Kagawi in your iPhone's Settings. Reminders for your own habits are separate: they are scheduled on your phone and do not use our servers.
+
 ## Who else handles your data
 
-We use Supabase to host the account and data described above. Sign in with Apple is provided by Apple. We use no advertising, analytics or crash-reporting services, and we do not sell your data.
+We use Supabase to host the account and data described above. Sign in with Apple and notification delivery are provided by Apple. We use no advertising, analytics or crash-reporting services, and we do not sell your data.
 
 ## What we do not collect
 
@@ -44,7 +60,7 @@ Your Apple Health numbers, location, contacts, photos, browsing history, or adve
 
 ## Keeping and deleting your data
 
-- You can delete your account on the You tab ("Delete your account"). This removes your account and everything stored online for it, including your backup and your shares. You choose whether your habits stay on your phone.
+- You can delete your account in the app: You tab, Account, "Delete Account". This removes your account and everything stored online for it, including your backup and your shares. You choose whether your habits stay on your phone.
 - Routines you shared stop being shared with the people you shared them with.
 - Our hosting provider keeps routine backups of its databases. Deleted data can remain in those backups for a short time before it ages out.
 - To delete data without the app, write to [hello@rojr.co](mailto:hello@rojr.co).
