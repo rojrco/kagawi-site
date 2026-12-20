@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kagawi support</title>
-<meta name="claude:search" content="The support page for Kagawi, a habit tracker for iPhone, in a bold yellow, teal and cream style with soft abstract shapes. Visitors find the contact address and open answers to common questions about accounts, rest days, Apple Health, sharing routines, signing out and deleting an account. A help centre or FAQ page.">
-<meta name="description" content="Help with Kagawi: contact a real person, and answers about accounts, rest days, Apple Health, sharing and deleting your account.">
+<meta name="claude:search" content="The support page for Kagawi, a habit tracker for iPhone, in a bold yellow, teal and cream style with soft abstract shapes. Visitors learn the basics (habits and routines, groups and friends), follow step-by-step how-tos, read how Apple Health and food apps work, and open answers to common questions. A help centre, user guide or FAQ page.">
+<meta name="description" content="Help with Kagawi: habits and routines, groups and friends, step-by-step how-tos, Apple Health and food apps, and answers to common questions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
@@ -55,11 +55,81 @@ a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(-
     <h1 id="h1">Here to help.</h1>
     <p class="lede">Something not working, or an idea to share? Write to <a href="mailto:hello@rojr.co"><strong>hello@rojr.co</strong></a>. A real person reads every message.</p>
   </div>
-  <svg class="wave" style="color:var(--sky)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,36 C240,70 520,72 760,42 C1000,12 1240,8 1440,38 L1440,80 L0,80 Z"/></svg>
+  <svg class="wave" style="color:var(--cream)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,36 C240,70 520,72 760,42 C1000,12 1240,8 1440,38 L1440,80 L0,80 Z"/></svg>
 </section>
 
 <style>
-.faq{background:var(--sky);padding:clamp(70px,9vw,120px) 0 clamp(120px,14vw,180px)}
+.jump{position:relative;z-index:3;display:flex;flex-wrap:wrap;gap:10px;margin-top:-6px;padding-bottom:10px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--teal);color:var(--cream);font-weight:800;font-size:.98rem;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.jump a:hover{transform:translateY(-2px)}
+.twave{position:absolute;left:0;top:0;display:block;width:100%;height:clamp(36px,6vw,80px);transform:translateY(-99%)}
+.sec{position:relative;padding:clamp(70px,9vw,120px) 0}
+.sec>.wrap>h2{font-weight:900;font-size:clamp(2.4rem,6vw,4.6rem);line-height:.95;letter-spacing:-.03em;max-width:14ch}
+.sec .sub{font-size:1.15rem;max-width:46ch;margin-top:16px}
+.pair{margin-top:clamp(40px,5vw,64px)}
+.pairh{font-weight:800;font-size:1.05rem;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.concept{position:relative;overflow:hidden;background:#fff;border-radius:28px;padding:clamp(24px,3vw,36px);box-shadow:0 8px 0 rgba(14,58,59,.1)}
+.concept .blob{position:absolute;right:-30px;top:-30px;width:92px;height:92px;border-radius:46% 54% 52% 48% / 55% 45% 55% 45%}
+.concept h3{position:relative;padding-right:56px;font-weight:900;font-size:clamp(1.8rem,3.2vw,2.5rem);letter-spacing:-.02em;line-height:1;margin-bottom:14px}
+.concept p{position:relative;max-width:46ch}
+.tip{margin-top:16px;padding:14px 20px;border-radius:18px;background:rgba(14,58,59,.06);font-size:1rem;max-width:80ch}
+.howsec{background:var(--pink);background-image:radial-gradient(rgba(14,58,59,.12) 2px,transparent 2.5px);background-size:26px 26px}
+.howgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,56px);align-items:start}
+details.how ol{margin:0;padding:0 24px 22px 52px;display:grid;gap:10px}
+details.how li{padding-left:4px}details.how li::marker{font-weight:900}
+.healthsec{background:var(--lime)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(36px,5vw,56px)}
+.panel{background:var(--cream);border-radius:28px;padding:clamp(22px,3vw,34px);box-shadow:0 8px 0 rgba(14,58,59,.14)}
+.panel h3{font-weight:900;font-size:1.5rem;letter-spacing:-.01em;margin-bottom:14px}
+.metrics{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.metrics li{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:14px;background:#fff}
+.metrics span{opacity:.75;text-align:right}
+.rules{display:grid;gap:12px}.rule{padding:12px 16px;border-radius:16px;background:#fff}.rule b{display:block}
+.panel ol{margin:0;padding-left:22px;display:grid;gap:10px}
+.panel.wide{grid-column:1/-1}
+.food{display:flex;gap:18px;align-items:center}
+.food .dot{flex:none;width:58px;height:58px;border-radius:50%;background:var(--mangga)}
+.good{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.good li{position:relative;padding-left:30px}
+.good li::before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:50%;background:var(--lime)}
+.good b{display:block}
+@media(max-width:860px){.cards,.howgrid,.hgrid,.good{grid-template-columns:minmax(0,1fr)}.metrics li{flex-direction:column;gap:0}.metrics span{text-align:left}}
+</style>
+<section class="sec" id="basics" style="background:var(--cream)" aria-labelledby="basics-h">
+  <div class="wrap">
+    <nav class="jump" aria-label="On this page"><a href="#basics">The basics</a><a href="#how-to">How to</a><a href="#apple-health">Apple Health</a><a href="#questions">Common questions</a></nav>
+    <h2 id="basics-h" style="margin-top:clamp(40px,5vw,64px)">The basics</h2>
+    <p class="sub">Four words you'll see around Kagawi, and how they fit together.</p>
+    <div class="pair"><h3 class="pairh">Habits and routines</h3><div class="cards"><article class="concept"><span class="blob" style="background:#C5DA4E"></span><h3>Habit</h3><p>One small thing you want to do, like <b>Drink water</b> or <b>Walk 8,000 steps</b>. Each habit has its own schedule (every day, certain days, or a few times a week), its own streak, and an optional reminder.</p></article><article class="concept"><span class="blob" style="background:#FDC440"></span><h3>Routine</h3><p>A named bundle of your own habits toward one goal, like <b>Mornings</b> or <b>Weight loss</b>. On Today it shows as one coloured block that folds away when you're done. Each habit keeps its own schedule, and a habit can be in one routine at a time. Habits that aren't in a routine sit under <b>On their own</b>.</p></article></div><p class="tip">Routines are about habits. Deleting a routine never deletes its habits: they move to On their own and keep their history.</p></div><div class="pair"><h3 class="pairh">Groups and friends</h3><div class="cards"><article class="concept"><span class="blob" style="background:#9A66CD"></span><h3>Group</h3><p>A set of people you do things with, like <b>Family</b> or <b>Book club</b>. A group shares one or more routines, so joining a group gives you those routines, each with your own goals. A group screen shows who showed up today, never who didn't. Up to 10 people.</p></article><article class="concept"><span class="blob" style="background:#33C1C1"></span><h3>Friends</h3><p>The Friends tab is everyone you share with, from your groups and your shared routines, listed A to Z. Tap someone to see what you share and, if they showed up today, send them a cheer. Requests waiting for you appear at the top.</p></article></div><p class="tip">Group means people, routine means habits. You can also share a single routine with a friend without making a group.</p></div>
+  </div>
+</section>
+<section class="sec howsec" id="how-to" aria-labelledby="how-h">
+  <svg class="twave" style="color:var(--pink)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,30 C200,70 400,70 620,40 C840,10 1040,0 1240,30 C1340,45 1400,50 1440,46 L1440,80 L0,80 Z"/></svg>
+  <div class="wrap">
+    <h2 id="how-h">How to</h2>
+    <p class="sub">Step by step, for the things people do most. Tap one to open it.</p>
+    <div class="howgrid"><details class="how"><summary>Add a habit</summary><ol><li>On the Today or Habits tab, tap <b>+</b> and choose <b>New habit</b>.</li><li>Give it a name, then pick how often: every day, certain days of the week, or a number of times a week.</li><li>Choose an icon and a colour, and a routine if you want it in one.</li><li>Tap <b>Save</b>. It shows on Today on the days it's due.</li></ol></details><details class="how"><summary>Make a routine</summary><ol><li>On the Habits tab, tap <b>New routine</b> (or <b>+</b>, then <b>New routine</b>).</li><li>Name it and pick a colour and symbol.</li><li>Add habits you already have with <b>Add existing</b>, or make new ones with <b>New habit</b>. Drag to reorder.</li><li>Tap <b>Save</b>. A routine needs a name and at least one habit.</li></ol></details><details class="how"><summary>Tick off a habit (and undo it)</summary><ol><li>On Today, tap the circle next to a habit. It fills in lime.</li><li>Tapped by mistake? Tap it again to undo.</li><li>Tap a routine's header to fold it away or open it again.</li></ol></details><details class="how"><summary>Take a rest day</summary><ol><li>On Today, swipe a habit to the right and choose <b>Rest day</b>.</li><li>The habit shows a moon and <b>Resting</b>, and your streak carries on.</li><li>Each habit can take up to 2 rest days a week, today or earlier. Swipe right again to undo.</li></ol></details><details class="how"><summary>Fill in a day you missed</summary><ol><li>On Today, tap the calendar button at the top right, or swipe the header at the top of Today left or right, to move between days.</li><li>On a past day, tick what you did. Streaks update straight away.</li><li>Future days are for looking ahead only, so they can't be ticked. Tap <b>Today</b> to jump back.</li></ol></details><details class="how"><summary>Set a reminder</summary><ol><li>Open the habit from the Habits tab and switch on <b>Reminder</b>.</li><li>Pick a time. The first time, iPhone asks if Kagawi can send notifications.</li><li>Reminders skip days you've already ticked or are resting. They're planned a week ahead, so open Kagawi at least once a week to keep them coming.</li></ol></details><details class="how"><summary>Start a group</summary><ol><li>Sign in on the You tab first.</li><li>On the Friends tab, tap <b>+</b> and choose <b>New group</b>.</li><li>Name it, and choose who can join: anyone with the code, or only people you approve.</li><li>Open the group to add your routines to it, then send people the group's code.</li></ol></details><details class="how"><summary>Join a group or routine with a code</summary><ol><li>Sign in on the You tab.</li><li>Tap <b>Join with a code</b> on the You tab, or <b>+</b> on the Habits or Friends tab.</li><li>Enter the 6-character code. The same box takes a group's code or a routine's code.</li><li>If the group asks for approval, you're in once they let you in. Health habits wait under <b>Almost there</b> until you set your own goals.</li></ol></details><details class="how"><summary>Send a cheer</summary><ol><li>On the Friends tab, tap someone who showed up today, then tap <b>Cheer</b>.</li><li>Or open a group and tap <b>Cheer</b> next to someone who showed up.</li><li>You can cheer each person once a day in each group. Cheers are only ever encouragement.</li></ol></details><details class="how"><summary>Choose your notifications</summary><ol><li>Sign in, then on the You tab open <b>Notifications</b>.</li><li>Switch on or off: <b>Cheers</b>, <b>Join requests</b>, <b>New group members</b> and <b>Friends' updates</b>.</li><li>Friends' updates come at the times you pick: morning (9:00 am), midday (1:00 pm) or evening (7:00 pm). They only name people who showed up.</li><li>Reminders for your own habits are set on each habit, not here.</li></ol></details></div>
+  </div>
+</section>
+<section class="sec healthsec" id="apple-health" aria-labelledby="health-h">
+  <svg class="twave" style="color:var(--lime)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,50 C220,14 440,8 660,34 C880,60 1100,70 1300,40 C1370,30 1420,26 1440,26 L1440,80 L0,80 Z"/></svg>
+  <div class="wrap">
+    <h2 id="health-h">Apple Health and food apps</h2>
+    <p class="sub">Kagawi can tick some habits for you using Apple Health. It only reads from Health, never writes to it, and your Health numbers never leave your phone. Friends only ever see that a habit was done.</p>
+    <div class="hgrid">
+      <div class="panel"><h3>What it can read</h3><ul class="metrics"><li><b>Steps</b><span>Walk 8,000 steps</span></li><li><b>Calories</b><span>About 2,000 kcal</span></li><li><b>Protein</b><span>Hit 100 g protein</span></li><li><b>Carbs</b><span>Keep carbs in range</span></li><li><b>Fat</b><span>Up to 70 g fat</span></li></ul></div>
+      <div class="panel"><h3>Three kinds of goal</h3><div class="rules"><div class="rule"><b>At least</b><p>Ticks as soon as you reach the goal, like 10,000 steps or 150 g of protein.</p></div><div class="rule"><b>Within a range</b><p>Stays in a range, like 2,000 kcal give or take 10%. You pick how wide, from 5% to 30%.</p></div><div class="rule"><b>At most</b><p>Stays under a limit, like 30 g of sugar.</p></div></div></div>
+      <div class="panel"><h3>Set up a Health habit</h3><ol><li>Add a habit (or open one on the Habits tab) and set <b>Track by</b> to <b>Apple Health</b>.</li><li>Pick what to measure (steps, calories, protein, carbs or fat), a goal rule, and an amount.</li><li>Tap <b>Save</b>. The first time, iPhone asks which Health data Kagawi can read: allow the ones you use.</li><li>That's it. The habit fills up during the day and ticks itself when the goal is met.</li></ol></div>
+      <div class="panel"><h3>Food apps</h3><div class="food"><span class="dot" aria-hidden="true"></span><p>Log food in MyFitnessPal, Cronometer, Lose It or MacroFactor? Turn on Apple Health sharing in that app once, and Kagawi reads your daily totals from Health. Only food logged after sharing is switched on comes through.</p></div><p style="margin-top:14px">Not seeing your numbers? In the Health app, go to Sharing, Apps, Kagawi, and check what's allowed. In your food app, make sure sharing with Apple Health is on.</p></div>
+      <div class="panel wide"><h3>Good to know</h3><ul class="good"><li><b>Range and at-most habits are decided at the end of the day.</b> So a tick never disappears after dinner. Until then you see your progress, and going over shows as a plain number, never in red.</li><li><b>Kagawi looks back over the last 3 days.</b> Logged lunch late? The tick can still land on yesterday.</li><li><b>Updates can lag a little.</b> iPhone sends step updates about once an hour, and Health can't be read while your phone is locked. Opening Kagawi catches up straight away.</li><li><b>No Health data? You can still tick it yourself.</b> Kagawi asks you to confirm first, so you know it wasn't counted from Health. A tick that came from Health can't be undone by tapping; it updates by itself if your numbers change.</li><li><b>Each device reads its own Health data.</b> Signing in on a new phone brings your habits and ticks, and Health numbers are read fresh there.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.faq{position:relative;background:var(--sky);padding:clamp(70px,9vw,120px) 0 clamp(120px,14vw,180px)}
 .faq .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(30px,5vw,80px)}
 .faq h2{font-weight:900;font-size:clamp(2.4rem,6vw,4.6rem);line-height:.95;letter-spacing:-.03em}
 .faq .mail{margin-top:22px;font-size:1.05rem;max-width:26ch}
@@ -72,7 +142,8 @@ details[open] summary::after{transform:rotate(45deg)}
 details p{padding:0 24px 22px;max-width:62ch}
 @media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
-<main class="faq">
+<section class="faq" id="questions">
+  <svg class="twave" style="color:var(--sky)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,40 C240,4 480,2 720,34 C960,66 1200,70 1440,36 L1440,80 L0,80 Z"/></svg>
   <div class="wrap">
     <div><h2>Common questions</h2><p class="mail">Still stuck? Write to <a href="mailto:hello@rojr.co">hello@rojr.co</a>.</p></div>
     <div>
@@ -86,7 +157,7 @@ details p{padding:0 24px 22px;max-width:62ch}
 <details><summary>I have a new phone.</summary><p>Sign in with the same Apple ID and your routines, habits and ticks arrive. Apple Health numbers are read fresh on each device.</p></details>
     </div>
   </div>
-</main>
+</section>
 
 <style>
 .foot{position:relative;background:var(--teal);color:var(--cream);padding:clamp(90px,11vw,140px) 0 40px;overflow:hidden}
