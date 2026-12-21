@@ -34,10 +34,14 @@ nav>*{pointer-events:auto}
 nav .mark{display:block;width:52px;height:52px;transform:rotate(-6deg);transition:transform .4s var(--pop)}
 nav .mark:hover{transform:rotate(4deg) scale(1.06)}
 nav .btn{min-height:46px;font-size:.95rem}
+.navr{display:flex;align-items:center;gap:10px}
+.tbtn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;background:rgba(14,58,59,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--cream);font-weight:800;font-size:.95rem;text-decoration:none;transition:background .25s var(--ease)}
+.tbtn:hover{background:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.tbtn:focus-visible{outline:3px solid var(--mangga);outline-offset:3px}
 </style>
 <nav aria-label="Main">
   <a href="#top" aria-label="Kagawi home"><svg class="mark" viewBox="0 0 616.42 616.42" aria-hidden="true"><use href="#logo-square"/></svg></a>
-  <a class="btn beta" href="https://testflight.apple.com/join/vRSPJmmH">Join the beta</a>
+  <div class="navr"><a class="tbtn" href="support.html">Support</a><a class="btn beta" href="https://testflight.apple.com/join/vRSPJmmH">Join the beta</a></div>
 </nav>
 
 <style>
@@ -391,7 +395,9 @@ nav .btn{min-height:46px;font-size:.95rem}
 
 <style>
 #faq{position:relative;background:var(--sky);padding:clamp(90px,12vw,150px) 0}
-#faq .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(30px,5vw,80px)}
+#faq .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,80px)}
+#faq h2{font-size:clamp(2.4rem,5vw,4.4rem)}
+#faq .more{margin-top:24px;display:flex;flex-direction:column;align-items:flex-start;gap:16px;max-width:30ch;font-size:1.05rem}
 details{background:var(--cream);border-radius:22px;margin-bottom:14px;box-shadow:0 6px 0 rgba(14,58,59,.18)}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 24px;font-weight:800;font-size:1.2rem;border-radius:22px}
 summary::-webkit-details-marker{display:none}
@@ -403,7 +409,7 @@ details p{padding:0 24px 22px;max-width:60ch}
 <section id="faq" aria-labelledby="faq-h">
   <svg class="wave" style="position:absolute;top:0;margin:0;transform:translateY(-99%);color:var(--sky)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,36 C240,70 520,72 760,42 C1000,12 1240,8 1440,38 L1440,80 L0,80 Z"/></svg>
   <div class="wrap">
-    <h2 id="faq-h">Questions</h2>
+    <div><h2 id="faq-h">Questions</h2><div class="more"><p>How-tos, Apple Health setup and more answers live on the support page.</p><a class="btn" href="support.html">Visit support</a></div></div>
     <div>
       <details><summary>Is Kagawi free?</summary><p>Yes, the beta is free. You need an iPhone on iOS 26 or later.</p></details>
       <details><summary>Do I need an account?</summary><p>No. Kagawi works fully on your phone. Sign in with Apple only when you want your habits on more than one device, or want to share with friends.</p></details>
