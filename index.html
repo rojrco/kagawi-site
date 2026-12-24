@@ -179,7 +179,8 @@ nav.lt .btn:focus-visible,nav.lt .tbtn:focus-visible,nav.lt a:focus-visible{outl
 .rail-nav button{width:48px;height:48px;border-radius:50%;border:0;background:var(--teal);color:var(--cream);font:800 20px/1 "Gabarito",sans-serif;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.25)}
 .rail-nav button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .card .ph{aspect-ratio:9/14.2}
-#cards.pinned{height:100svh;padding:clamp(84px,11svh,120px) 0 18px;display:flex;flex-direction:column;justify-content:space-between}
+/* the extra 80px sits below the screen while pinned, so the next wave never covers the captions */
+#cards.pinned{height:calc(100svh + 80px);padding:clamp(84px,11svh,120px) 0 98px;display:flex;flex-direction:column;justify-content:space-between}
 .pinned .head{margin-bottom:0;width:100%}.pinned h2{font-size:min(6vw,9.5svh)}
 .pinned .track{padding-top:46px;padding-bottom:0}
 .pinned .card{width:min(290px,calc((100svh - 440px)*.634))}
